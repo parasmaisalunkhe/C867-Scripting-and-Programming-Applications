@@ -26,11 +26,11 @@ Student::Student(string id, string fn, string ln, string email, int age, int* nd
     this->first_name = fn;
     this->last_name = ln;
     this->email_address = email;
-    this->age = 0;
+    this->age = age;
     this->numDaysToCompleteEachCourse[0] = ndc[0];
     this->numDaysToCompleteEachCourse[1] = ndc[1];
     this->numDaysToCompleteEachCourse[2] = ndc[2];
-    this->degree = UNKNOWN;
+    this->degree = d;
 }
 
 string Student::getID(){
@@ -63,7 +63,7 @@ DegreeProgram Student::getDegreeProgram()
 }
 void Student::print()
 {
-    string programString = "UNKNOWN";
+    string programString = "UNKNOWN!";
     if (degree == SECURITY) {
         programString = "SECURITY";
     }
@@ -74,7 +74,7 @@ void Student::print()
         programString = "SOFTWARE";
     }
     else {
-        programString = "UNKNOWN";
+        programString = "UNKNOWN##";
     }
     cout << student_ID << '\t';
     cout << "First Name: " << first_name << '\t';
