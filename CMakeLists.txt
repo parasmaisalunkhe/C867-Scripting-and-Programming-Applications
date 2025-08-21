@@ -10,5 +10,5 @@ add_executable(C867_Scripting_and_Programming___Applications
         main.cpp
         roster.cpp
         roster.h
-        student.cpp
-        student.h)
+        Student.cpp
+        Student.h)
