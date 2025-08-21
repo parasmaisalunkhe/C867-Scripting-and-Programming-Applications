@@ -27,7 +27,7 @@ int main() {
 
 	Roster classRoster;
 
-.
+
 	int i = 0;
 	for (i = 0; i < numStudents; ++i) {
 		classRoster.parseStudentData(studentData[i]);
